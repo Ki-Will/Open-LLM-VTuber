@@ -8,6 +8,8 @@ from .live import LiveConfig
 from .i18n import I18nMixin, Description
 
 
+import utils.transport
+import utils.session
 class Config(I18nMixin, BaseModel):
     """
     Main configuration for the application.
